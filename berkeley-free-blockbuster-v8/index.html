@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berkeley Free Blockbuster</title>
+  <meta name="description" content="A community Free Blockbuster in Berkeley, CA — take a movie, leave a movie. Join the mailing list for updates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <div class="brand">
+        <img src="images/logo.svg" alt="Berkeley Free Blockbuster logo">
+        <div class="brand-title">Berkeley Free Blockbuster</div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="staff.html">Staff Picks</a>
+        <a href="location.html">Location</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>Bringing the magic of movie nights back.</h1>
+        <p>Our Berkeley Free Blockbuster lets you <strong>take a movie, leave a movie</strong>, and keep the spirit of community rentals alive — <strong>never a late fee!</strong></p>
+        <a class="cta-btn" href="location.html">Find the Box</a>
+      </div>
+      <div class="card">
+        <h2 style="margin-top:0; font-family:'Bebas Neue',sans-serif; font-size:34px; color:#0051A3;">Join the Mailing List</h2>
+        <p class="small" style="color:#333;">Get updates, Staff Picks, and more.</p>
+        <form name="mailing-list" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+          <p class="hidden" style="display:none;">
+            <label>Don’t fill this out: <input name="bot-field"></label>
+          </p>
+          <input type="hidden" name="form-name" value="mailing-list">
+          <label for="email" style="display:block; font-weight:600; margin:8px 0 6px;">Email address</label>
+          <input id="email" type="email" name="email" placeholder="you@example.com" required
+                 style="width:100%; padding:12px; border:2px solid #0a0a0a; border-radius:10px; margin-bottom:10px;">
+          <button class="cta-btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">What is a Free Blockbuster?</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Take a Movie</h3>
+          <p>Browse the selection and grab something for your next movie night.</p>
+        </div>
+        <div class="card">
+          <h3>Leave a Movie</h3>
+          <p>Have DVDs, Blu-rays, or VHS tapes? Drop them off and share the love with neighbors.</p>
+        </div>
+        <div class="card">
+          <h3>Keep It Rolling</h3>
+          <p>We’re powered by the community. Donations help keep the box stocked and tidy.</p>
+        </div>
+      </div>
+      <p class="small" style="margin-top:14px;">Inspired by the movement at <a href="https://www.freeblockbuster.org/" target="_blank" rel="noopener">FreeBlockbuster.org</a>.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div style="display:flex; gap:20px; align-items:center;">
+        <img src="images/logo.svg" alt="logo small" style="height:46px;">
+        <div>
+          <strong>Berkeley Free Blockbuster</strong><br>
+          Berkeley, California • Take a movie, leave a movie.
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

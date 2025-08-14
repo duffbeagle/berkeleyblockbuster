@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <title>BFB Logo Ticket Style</title>
+  <path d="M20 20 H720 L780 60 V260 L720 280 H20 Z" fill="#0051A3" stroke="#FFD700" stroke-width="10"/>
+  <path d="M35 35 H705 L765 65 V255 L705 265 H35 Z" fill="none" stroke="#FFD700" stroke-width="4"/>
+  <g fill="#FFD700" font-family="Impact, Arial Black, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="380" y="160" font-size="120" letter-spacing="4">BFB</text>
+    <text x="380" y="210" font-size="34" letter-spacing="2">SINCE 2025</text>
+  </g>
+</svg>
